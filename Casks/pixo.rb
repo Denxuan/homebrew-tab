@@ -1,6 +1,6 @@
 cask "pixo" do
-  version "0.1.33"
-  sha256 "22d5146fbf11a4c5bf632e0447a9744d1f50c59bd8faa794e068263b4db911b7"
+  version "0.1.34"
+  sha256 "55122f8b5fc72fec76f2de55aa66e3c684370494559ef6c134b48a68f3acbc0c"
 
   url "https://github.com/Denxuan/Pixo/releases/download/v#{version}/pixo-macos-universal.dmg"
   name "Pixo"
