@@ -1,12 +1,12 @@
 cask "pixo" do
-  version "1.0.24"
+  version "1.0.25"
 
   on_arm do
-    sha256 "097fae0ab1e9645d1aece58f6d4026999f41655f9430690fc13da11c0c3ff28e"
+    sha256 "afb144b5eec332942667b091436fbd274ffa8c453fe3d659ff24cb796094c836"
     url "https://github.com/Denxuan/Pixo/releases/download/v#{version}/pixo-macos-arm64-#{version}.dmg"
   end
   on_intel do
-    sha256 "b8b811547f224734d3836a03e6e070699e6cbbd13045944b18856ddb5036ccea"
+    sha256 "79d45cd03a4a0c33544efa15de9d1754ca2b6564963075555b091c07f476ef1e"
     url "https://github.com/Denxuan/Pixo/releases/download/v#{version}/pixo-macos-x64-#{version}.dmg"
   end
 
